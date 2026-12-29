@@ -12,17 +12,16 @@
   <img src="gorseller/akis.jpg" width="31%" alt="Okurların paylaşımları">
 </p>
 <p align="center">
-  <img src="gorseller/2-raflar.jpg" width="31%" alt="Gerçek sırt fotoğraflarıyla raflar">
-  <img src="gorseller/8-kitap.jpg" width="31%" alt="İncelenen bir kitap">
+  <img src="gorseller/2-kitap.jpg" width="31%" alt="İncelenen bir kitap">
   <img src="gorseller/3-pomodoro.jpg" width="31%" alt="Masada Pomodoro">
+  <img src="gorseller/plak.jpg" width="31%" alt="Sevilen albümlerden yapılmış plaklar">
 </p>
 <p align="center">
-  <img src="gorseller/plak.jpg" width="31%" alt="Plak dolabı ve pikap">
   <img src="gorseller/5-gece.jpg" width="31%" alt="Yağmurlu gecede kütüphane">
   <img src="gorseller/7-balkon.jpg" width="31%" alt="Balkondan göl manzarası">
 </p>
 
-<p align="center"><sub>Görsellerdeki kütüphane, okurlar ve paylaşımlar örnektir.</sub></p>
+<p align="center"><sub>Görsellerdeki kütüphane, okurlar ve paylaşımlar örnektir.<br>Albüm kapakları: <a href="https://www.joshwoodward.com">Josh Woodward</a>, <a href="https://www.scottbuckley.com.au">Scott Buckley</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>), Broke For Free, Kai Engel (<a href="https://creativecommons.org/licenses/by/3.0/deed.tr">CC BY 3.0</a>), kırpılmıştır; Komiku, Loyalty Freak Music, Monplaisir (CC0).</sub></p>
 
 ## Neler yapabilirsin?
 
@@ -31,7 +30,7 @@
 - **Okurlarla buluş:** akışta paylaşımlara yorum yap, başka kütüphaneleri gez, birlikte Pomodoro yap.
 - **Odanı döşe:** duvarları, mobilyaları, ışığı ve bitkileri seç. Penceredeki hava, seçtiğin şehrin havasına uyar.
 - **Odaklan:** Pomodoro ile oku ya da çalış, kazandığın kitap ruhlarıyla odana yeni eşyalar al.
-- **Müzik dinle:** pikaba bir plak koy ya da kendi plağını yap.
+- **Müzik dinle:** sevdiğin albümü arayıp plağını yap, rafında sergile, pikapta çal.
 
 ## Nasıl yapıldı?
 
