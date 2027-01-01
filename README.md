@@ -4,7 +4,9 @@
 
 <p align="center">Kitaplarını üç boyutlu kütüphanende sergile, bir plak koy, masana otur ve okumaya dal.</p>
 
-<p align="center"><b>Durum:</b> kapalı testte · iPhone ve Android</p>
+<p align="center"><b><a href="https://apps.apple.com/tr/app/id6852603886">App Store'dan ücretsiz indir</a></b></p>
+
+<p align="center">iPhone, iPad ve Apple çipli Mac (Türkiye) · Android: kapalı testte</p>
 
 <p align="center">
   <img src="gorseller/1-kutuphane.jpg" width="31%" alt="Kütüphanenin genel görünümü">
